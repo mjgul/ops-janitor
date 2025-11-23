@@ -1,0 +1,21 @@
+[project]
+name = "ops-janitor"
+version = "0.1.0"
+description = "A DevOps CLI tool for cleaning Docker resources and managing AWS instances."
+authors = [
+    {name = "Your Name", email = "you@example.com"},
+]
+dependencies = [
+    "typer[all]>=0.9.0",
+    "boto3>=1.34.0",
+    "docker>=7.0.0",
+    "rich>=13.7.0",
+]
+requires-python = ">=3.9"
+
+[project.scripts]
+ops-janitor = "ops_janitor.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
